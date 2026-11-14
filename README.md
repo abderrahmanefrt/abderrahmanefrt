@@ -96,13 +96,13 @@ Full-stack healthcare system
 
 
 
+
 ## 📈 GitHub Stats
 
-> `abderrahmanefrt`
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abderrahmanefrt&show_icons=true&theme=radical&hide_border=true)
 
-![Stats](https://github-readme-stats.vercel.app/api?username=abderrahmanefrt&show_icons=true&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abderrahmanefrt&layout=compact&theme=radical&hide_border=true)
 
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abderrahmanefrt&layout=compact&theme=radical)
 
 
 
