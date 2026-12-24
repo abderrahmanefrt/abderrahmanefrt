@@ -1,120 +1,65 @@
-# 👋 Hello, I'm **Ferhat Abderrahmane**
+<a href="https://ferhatdev.me"><img src="images/banner.gif" width="100%" alt="Ferhat Abderrahmane, computer vision and full-stack development. On the right, a rotating 3D point cloud."></a>
 
-Welcome to my GitHub profile! I'm a passionate **Full-Stack Developer** and an aspiring **Computer Vision Engineer**.  
-My current focus is on **AI, Machine Learning, and Vision Systems**—building models that help machines interpret and understand the visual world.
+I'm a developer from Algeria, at USTHB. I train models that look at images, and I build the web and mobile apps that put them to use.
 
-I enjoy solving real problems using efficient architectures, clean code, and modern tools across web, mobile, and AI ecosystems.
+The dots moving in the banner are three boxes on a table, rebuilt in 3D from two photos. The code is in [this repo](https://github.com/abderrahmanefrt/3D-Reconstruction-from-Stereo-Images-using-Computer-Vision).
 
+### Some of my work
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/abderrahmanefrt/3D-Reconstruction-from-Stereo-Images-using-Computer-Vision"><img src="images/stereo.jpg" alt="Two photos of boxes joined by green matching lines"></a><br>
+      <b>3D from two photos</b><br>
+      Calibration, SIFT matching and triangulation. 867 points, in real millimetres.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/abderrahmanefrt/Real-vs-Fake-Face-Classification-using-PCA-and-SVM"><img src="images/face.jpg" alt="Heat map of a face"></a><br>
+      <b>Real or fake face</b><br>
+      PCA and an SVM, no deep learning. 84% on 2,408 test images.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/abderrahmanefrt/Chest-XRay-Pneumonia-CNN"><img src="images/xray.jpg" alt="Chest X-ray"></a><br>
+      <b>Pneumonia on X-rays</b><br>
+      A CNN written from scratch. 77.7% on the test set, and the README explains where it fails.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/abderrahmanefrt/Doctori"><img src="images/doctori.jpg" alt="Doctori home page"></a><br>
+      <b>Doctori</b><br>
+      Book a doctor in Algeria, at the clinic or at home. <a href="https://doctoridz.netlify.app/">Try it</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/abderrahmanefrt/fella7com"><img src="images/fella7com.jpg" alt="Fella7com home page"></a><br>
+      <b>Fella7com</b><br>
+      A marketplace for Algerian farmers, with a chat that quotes prices in dinars. <a href="https://fella7com.vercel.app">Try it</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/abderrahmanefrt/GRIDLOCK-City-under-Pression"><img src="images/gridlock.jpg" alt="Gridlock title screen"></a><br>
+      <b>Gridlock</b><br>
+      A racing game about traffic and game theory, made with a team. <a href="https://gridlock-city.netlify.app/">Play it</a>
+    </td>
+  </tr>
+</table>
 
-## 🚀 About Me
+Also worth a look:
 
-- 🔭 **Currently focusing on:** Computer Vision, AI/ML & systems programming  
-- 💻 Working with: Node.js, React, Flutter, Python (OpenCV, TensorFlow)  
-- 🌱 Learning: Deep Learning for vision, real-time detection & model optimization  
-- 🎯 Goal: Build intelligent, scalable applications powered by vision & automation  
-- 📫 Reach me: **abderrahmaneferhat93@gmail.com**
+- [CV Micro-APIs](https://github.com/abderrahmanefrt/CV-micro-APIs-SaaS): OCR, background removal and object detection behind one API key
+- [ProLang](https://github.com/abderrahmanefrt/ProLang-Compiler-A-C-based-Compiler-for-Procedural-Languages): a small language and its compiler, in C, down to 8086 assembly
+- [Nash solver](https://github.com/abderrahmanefrt/nash-equilibrium-solver): a neural network that predicts the equilibrium of a game
+- [Adaptive Apriori](https://github.com/abderrahmanefrt/Adaptive-Apriori-Mining): association rules without hand-picked thresholds, 39 times faster than the classic version on 988 heart disease records
 
+### What I use
 
+- **Vision**: Python, OpenCV, PyTorch, TensorFlow, scikit-learn
+- **Web and mobile**: React, TypeScript, Node.js, Express, FastAPI, Flutter
+- **Data and tools**: PostgreSQL, MySQL, MongoDB, Docker, Linux
 
-## 👁️ Computer Vision & AI — *My Main Focus*
+### Contact
 
-<p>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-</p>
+I take on freelance projects. Write to me at [abderrahmaneferhat93@gmail.com](mailto:abderrahmaneferhat93@gmail.com), or see everything at [ferhatdev.me](https://ferhatdev.me).
 
-### What I'm currently exploring:
-- 👁️ Image classification, object detection, segmentation  
-- 🤖 Real-time video processing with OpenCV  
-- 📦 Complete CV pipelines: preprocessing → model training → inference  
-- 🧪 Experiments with YOLO, CNN architectures, custom datasets  
-- 🚀 Deploying CV models to mobile (Flutter) & web apps *(soon)*  
-
-
-## 🛠️ Technical Stack
-
-### Programming Languages
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-</p>
-
-### Frontend Development
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-</p>
-
-### Backend Development
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-</p>
-
-### Databases
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-</p>
-
-### DevOps & Tools
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-</p>
-
-
-
-## 🏆 Featured Projects
-
-### 👁️ Computer Vision Projects
-**AI-powered vision experiments & mini-projects**  
-- Object detection & classification  
-- Shape detection, contours, image filtering  
-- Dataset creation & training pipelines  
-- Deployment experiments  
-
-
-
-
-### 🏥 Medical Appointment Platform  
-Full-stack healthcare system  
-- React, Node.js, PostgreSQL  
-- Real-time scheduling, geolocation, reviews  
-- **[GitHub Repo](https://github.com/abderrahmanefrt/frontend-pfe)**
-
-
-
-
-
-
-
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abderrahmanefrt&show_icons=true&theme=radical&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abderrahmanefrt&layout=compact&theme=radical&hide_border=true)
-
-
-
-
-## 🤝 Connect With Me
-<p>
-  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
-
-
-
-## 💡 Fun Fact  
-When I'm not coding, I'm probably experimenting with **camera setups, real-time filters, or brewing strong coffee ☕**.
-
-⚡ *Always open to collaborations in AI, Computer Vision, and Full-Stack development!*
+When I'm not coding, I'm probably playing with a camera setup or making strong coffee.
